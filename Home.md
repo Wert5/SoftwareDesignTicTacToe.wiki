@@ -1,2 +1,2 @@
 Welcome to the SoftwareDesignTicTacToe wiki!
-IT DOES NOTHING!
+IT DOES NOTHING! (yet)
